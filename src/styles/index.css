@@ -1,0 +1,295 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Fundo degradê ===== */
+body {
+  background: linear-gradient(
+      135deg,
+      rgba(226, 226, 226, 1) 0%,
+      rgba(219, 219, 219, 1) 50%,
+      rgba(209, 209, 209, 1) 50%,
+      rgba(254, 254, 254, 1) 100%
+    )
+    center/cover no-repeat;
+  min-height: 100vh;
+  color: #222;
+}
+
+/* ===== Container ===== */
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2em 1em;
+  gap: 2em;
+}
+
+/* ===== Grid de produtos ===== */
+.produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2em;
+  justify-content: center;
+  width: 100%;
+  max-width: 1300px;
+  padding: 1em;
+}
+
+/* ===== Card ===== */
+.card-produto-container {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 25px 20px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-produto-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Badge (ex: desconto) ===== */
+.card-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: linear-gradient(
+    to right,
+    rgba(169, 3, 41, 1) 0%,
+    rgba(196, 72, 72, 1) 44%,
+    rgba(170, 34, 56, 1) 100%
+  );
+  color: #fff;
+  padding: 5px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+/* ===== Imagem ===== */
+.card-produto-imagem {
+  width: 90%;
+  height: 200px;
+  object-fit: contain;
+  transition: transform 0.5s;
+  background-color: #f9f9f9;
+  border-radius: 15px;
+}
+
+.card-produto-container:hover .card-produto-imagem {
+  transform: scale(1.05);
+}
+
+/* ===== Conteúdo ===== */
+.card-produto-conteudo {
+  padding: 20px;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Fundo degradê ===== */
+body {
+  background: linear-gradient(
+      135deg,
+      rgba(226, 226, 226, 1) 0%,
+      rgba(219, 219, 219, 1) 50%,
+      rgba(209, 209, 209, 1) 50%,
+      rgba(254, 254, 254, 1) 100%
+    )
+    center/cover no-repeat;
+  min-height: 100vh;
+  color: #222;
+}
+
+/* ===== Container ===== */
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2em 1em;
+  gap: 2em;
+}
+
+/* ===== Grid de produtos ===== */
+.produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2em;
+  justify-content: center;
+  width: 100%;
+  max-width: 1300px;
+  padding: 1em;
+}
+
+/* ===== Card ===== */
+.card-produto-container {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 25px 20px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-produto-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Badge (ex: desconto) ===== */
+.card-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: linear-gradient(
+    to right,
+    rgba(169, 3, 41, 1) 0%,
+    rgba(196, 72, 72, 1) 44%,
+    rgba(170, 34, 56, 1) 100%
+  );
+  color: #fff;
+  padding: 5px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+/* ===== Imagem ===== */
+.card-produto-imagem {
+  width: 90%;
+  height: 200px;
+  object-fit: contain;
+  transition: transform 0.5s;
+  background-color: #f9f9f9;
+}
+
+.card-produto-container:hover .card-produto-imagem {
+  transform: scale(1.05);
+}
+
+/* ===== Conteúdo ===== */
+.card-produto-conteudo {
+  padding: 20px;
+}
+
+.card-produto-nome {
+  font-size: 18px;
+  font-weight: 700;
+  color: #18181b;
+  margin: 0 0 10px;
+  letter-spacing: -0.5px;
+}
+
+/* ===== Preço ===== */
+.card-produto-preco {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.preco-antigo {
+  font-size: 13px;
+  text-decoration: line-through;
+  color: #a1a1aa;
+  margin-bottom: 2px;
+}
+
+.preco-novo {
+  font-size: 20px;
+  font-weight: 700;
+  color: #18181b;
+}
+
+/* ===== Botão ===== */
+.card-produto-botao {
+  background: linear-gradient(45deg, #18181b, #27272a);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: 0.3s;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+}
+
+.card-produto-botao:hover {
+  background: linear-gradient(45deg, #27272a, #3f3f46);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Meta (ex: estoque / avaliações) ===== */
+.card-produto-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #f4f4f5;
+  padding-top: 12px;
+  margin-top: 12px;
+}
+
+.card-produto-stock {
+  font-size: 11px;
+  font-weight: 600;
+  color: #22c55e;
+}
+
+/* ===== Responsividade ===== */
+@media (max-width: 400px) {
+  .card-produto-container {
+    width: 90%;
+  }
+
+  .card-produto-nome {
+    font-size: 16px;
+  }
+
+  .card-produto-imagem {
+    height: 180px;
+  }
+
+  .preco-novo {
+    font-size: 18px;
+  }
+
+  .card-produto-botao {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+}
